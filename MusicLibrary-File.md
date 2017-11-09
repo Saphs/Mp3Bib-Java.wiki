@@ -1,4 +1,4 @@
 # MusicLibrary
-The File MusicLibrary.conf has the locations to look for music.
+The file MusicLibrary.conf has the locations to look for music.
 Each line represents one directory.
-Absolute Paths are preferred
+Absolute paths are preferred
