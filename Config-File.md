@@ -1,4 +1,4 @@
-# The config File
+# The Config File
 The config file is located in "settings.conf".
 The config file is a JSON formatted File.
 The settings are case-sensitive.
